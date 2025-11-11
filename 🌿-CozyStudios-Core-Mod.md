@@ -59,7 +59,7 @@ Majestic mounts from the deep woods.
 A rare merchant with magical goods.
 
 **Behavior**
-- Spawns near players like the Wandering Trader.
+- Spawns near players like the Wandering Trader. (20% chance every 30 minutes)
 - Sells Cozy Crumbs and Mystical Berries.
 - 15% chance to sell a Golden Leaf (price range: 48–64 emeralds).
 
