@@ -72,6 +72,8 @@ Repels mobs and prevents mob spawning.
 - **Range:** 35 blocks by default (configurable).
 - **Recipe:** 8× Lantern + 1× Golden Leaf (center).
 - Fully configurable (radius and behavior).
+- Can visually see radius by pressing the keybind R (Default) while within the radius of the lantern.
+
 
 ---
 
